@@ -1,0 +1,58 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "Python Debugger: portfolio_constraints_efts",
+            "type": "debugpy",
+            "request": "launch",
+            "program": "${file}",
+            "console": "integratedTerminal",
+            "args": [
+                "--portfolio",
+                "./portfolio_constraints_efts.csv",
+                "--show-dates",
+                "--withdrawal",
+                "6000",
+                "--capital",
+                "1400000"
+            ]
+        },
+        
+        {
+            "name": "Python Debugger: dale-esg-VBND-etfs.csv",
+            "type": "debugpy",
+            "request": "launch",
+            "program": "${file}",
+            "console": "integratedTerminal",
+            "args": [
+                "--portfolio",
+                "./dale-esg-VBND-etfs.csv",
+                "--show-dates",
+                "--withdrawal",
+                "6000",
+                "--capital",
+                "1400000",
+                "--use-common-start",
+                
+            ]
+        }
+                {
+            "name": "Python Debugger: dale-esg-VBND-ILB-etfs.csv",
+            "type": "debugpy",
+            "request": "launch",
+            "program": "${file}",
+            "console": "integratedTerminal",
+            "args": [
+                "--portfolio",
+                "./dale-esg-VBND-ILB-etfs.csv",
+                "--show-dates",
+                "--withdrawal",
+                "6000",
+                "--capital",
+                "1400000",
+                "--use-common-start",
+                
+            ]
+        }
+    ]
+}

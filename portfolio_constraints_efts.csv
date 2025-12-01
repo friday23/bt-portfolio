@@ -1,0 +1,16 @@
+Category,Ticker,Allocation
+Equities Int,VGS.AX,0.11
+Equities Int,IVV.AX,0.06
+Equities Int,IHVV.AX,0.07
+Equities Int,EMKT.AX,0.07
+Equities Int,NDQ.AX,0.03
+Equity,VAS.AX,0.11
+Equity,VHY.AX,0.07
+Equity,OZF.AX,0.02
+Equity,ATEC.AX,0.04
+Equity,GRNV.AX,0.03
+Fixed,IAF.AX,0.13
+Fixed,VIF.AX,0.12
+Fixed,VCF.AX,0.07
+Fixed Int,BILL.AX,0.04
+Fixed Int,IFRA.AX,0.03
